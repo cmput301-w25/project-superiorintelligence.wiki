@@ -5,8 +5,7 @@
 ![US 01 05, 04](https://github.com/user-attachments/assets/bc563d68-8af6-417a-878f-c3c840c5262d)
 
 **[Profile] 03**
-![Log-In](https://github.com/user-attachments/assets/ec3bd80f-684a-436d-b1ef-dc59e83f8945)
-
+![Log-In Page](https://github.com/user-attachments/assets/682b8746-71bc-48ee-b277-568b030dadf8)
 
 **[Mood Follow] 05**
 ![Mood following](https://github.com/user-attachments/assets/ae2baf68-41f7-4254-96ca-f05863ddf71d)
