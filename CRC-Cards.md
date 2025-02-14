@@ -60,3 +60,11 @@
 | Access user's device (gallery, camera) | Profile|
 | Store photo to database | StorageManager |
 | Show overview of the photo | MoodEvent |
+
+## MoodReason
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+| Retrieve/store text from textbox | StorageManager |
+| Validate text's size | MoodEvent |
+
+
