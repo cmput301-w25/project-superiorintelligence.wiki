@@ -14,7 +14,8 @@
 | Store unique username and user information | MoodEvent |
 | Manage user preferences | MoodHistory |
 | Maintain list of followed users | MoodFollowing |
-|  | StorageManager |
+| Manage user's permission (location, device, etc) | StorageManager |
+
 
 ## MoodHistory
 | **Responsibilities** | **Collaborators** |
@@ -52,3 +53,10 @@
 | Retrieve the user’s current location | MoodEvent |
 | Attach location data to mood events (optional) | MoodMap |
 | Filter mood events based on proximity |  |
+
+## MoodPhoto
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+| Access user's device (gallery, camera) | Profile|
+| Store photo to database | StorageManager |
+| Show overview of the photo | MoodEvent |
