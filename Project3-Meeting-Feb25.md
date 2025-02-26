@@ -38,3 +38,4 @@ Sprint Planning: each week give issues
 - will be working on next week 
 
 GO ASSIGN THE SUB-ISSUES YOU'RE WORKING ON TO YOURSELF 
+MONDAY (march 3rd) MORNING SHOULD HAVE ALMOST EVERYTHING DONE 
