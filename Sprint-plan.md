@@ -1,1 +1,1 @@
-[sprint plan.pdf](https://github.com/user-attachments/files/19044657/sprint.plan.pdf)
+https://docs.google.com/document/d/e/2PACX-1vSbe5QIo7FkT3XcsncN8WrJvkphZA4y5n7IcpX9pirkUoWb2Uroy05LraRCI7vpdTCzr3YG6ZepnqZf/pub
