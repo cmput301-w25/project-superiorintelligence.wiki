@@ -60,6 +60,7 @@ Reason: waiting on other member's work as a base
 
 Finished last week:
 - 02.01.01 mood reason textbox #36
+- Set up and connect firebase to the project 
 
 Not finished:
 - 02.04.01 drop-down list for social situation #11
