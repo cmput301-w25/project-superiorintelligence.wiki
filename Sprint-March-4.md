@@ -1,0 +1,66 @@
+Sprint Project 3 Progress March 4:
+
+Goal This Week:
+
+Michael: 03.01.01
+Arshdeep: 07.01.01
+Kennedy: 02.02.01 #33, 02.03.01 #67
+Grace: 02.04.01 #11, 01.04-01.06
+Naved:
+Abdul: 
+
+
+========Last week Report========
+
+**Michael**
+
+Not finished/In progress:
+US 03.01.01
+- currently working on constructing the user database
+- need to update/more to add onto sub-stories
+Reason: big sub-issues that still requires some small details to finish 
+
+
+**Arshdeep**
+
+Finished last week:
+- The system must display each mood event’s emotional state and the associated username on a map. #47 -- done
+- The map must only display mood events where location data is present. #48-- done
+- The system must allow filtering the “following” list (e.g. by user, by date, by mood type). #45 -- done
+
+Not finished:
+- US 07.01.01 User is offline #61
+Reason: required setting up and testing with database
+
+**Kennedy**
+
+Finished last week:
+- Add photo fragment with options to take a picture/choose from device storage #34 
+- Taking a photo from user’s camera #35
+- Inserting a photo from user’s device #64
+- Permission to access user’s device #65
+- Overview of the photo #66
+- Photographic image’s size validation: max 65536 bytes #68
+- Profile XML #119
+
+Not finished:
+- Add photo button #33
+- Image Storage database #67
+Reason: waiting on other member's work as a base 
+
+**Grace**
+
+Finished last week:
+- 02.01.01 mood reason textbox #36
+
+Not finished:
+- 02.04.01 drop-down list for social situation #11
+Reason: still working on changing the style of drop-down list
+- 01.04 - 01.06 (edit, view, remove mood event)
+Reason: waiting on the base of mood event to be created
+
+**Naved**
+
+
+**Abdul**
+
