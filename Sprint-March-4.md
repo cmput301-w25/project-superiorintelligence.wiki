@@ -10,7 +10,7 @@ Kennedy: 02.02.01 #33, 02.03.01 #67
 
 Grace: 02.04.01 #11, 01.04-01.06
 
-Naved:
+Naved: 01.01.01, 01.02.01, 01.03.01
 
 Abdul: 
 
@@ -72,6 +72,16 @@ Reason: waiting on the base of mood event database to be created
 
 **Naved**
 
+Not finished: 
+
+- UI Design for Adding Mood Event #104 [Started]
+- Automatic Timestamp #105 [Yet to Start]
+- Emotional State Validation #106 [Yet to Start]
+- Predefined List of Emotional States #107 [Yet to Start]
+- Mood Dropdown #108 [Yet to Start]
+- List of emoticons #98 [Yet to Start]
+- List of Colours #99 [Yet to Start]
+Reason: midterm and religious obligations
 
 **Abdul**
 
