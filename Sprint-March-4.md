@@ -81,6 +81,7 @@ Not finished:
 - Mood Dropdown #108 [Yet to Start]
 - List of emoticons #98 [Yet to Start]
 - List of Colours #99 [Yet to Start]
+
 Reason: midterm and religious obligations
 
 **Abdul**
