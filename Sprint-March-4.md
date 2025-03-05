@@ -68,7 +68,7 @@ Reason: Ran into github conflict, problem with trying to push but branch was not
 still working on changing the style of drop-down list
 - 01.04 - 01.06 (edit, view, remove mood event)
 
-Reason: waiting on the base of mood event to be created
+Reason: waiting on the base of mood event database to be created
 
 **Naved**
 
