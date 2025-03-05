@@ -3,10 +3,15 @@ Sprint Project 3 Progress March 4:
 Goal This Week:
 
 Michael: 03.01.01
+
 Arshdeep: 07.01.01
+
 Kennedy: 02.02.01 #33, 02.03.01 #67
+
 Grace: 02.04.01 #11, 01.04-01.06
+
 Naved:
+
 Abdul: 
 
 
