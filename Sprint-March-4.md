@@ -1,6 +1,6 @@
-Sprint Project 3 Progress March 4:
+# Sprint Project 3 Progress March 4:
 
-Goal This Week:
+## Goal This Week:
 
 Michael: 03.01.01
 
@@ -15,7 +15,7 @@ Naved:
 Abdul: 
 
 
-========Last week Report========
+## ========Last week Report========
 
 **Michael**
 
