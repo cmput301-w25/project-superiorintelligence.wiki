@@ -64,7 +64,8 @@ Finished last week:
 Not finished:
 - 02.04.01 drop-down list for social situation #11
 
-Reason: still working on changing the style of drop-down list
+Reason: Ran into github conflict, problem with trying to push but branch was not up-to-date
+still working on changing the style of drop-down list
 - 01.04 - 01.06 (edit, view, remove mood event)
 
 Reason: waiting on the base of mood event to be created
