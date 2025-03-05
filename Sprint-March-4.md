@@ -23,6 +23,7 @@ Not finished/In progress:
 US 03.01.01
 - currently working on constructing the user database
 - need to update/more to add onto sub-stories
+
 Reason: big sub-issues that still requires some small details to finish 
 
 
@@ -35,6 +36,7 @@ Finished last week:
 
 Not finished:
 - US 07.01.01 User is offline #61
+
 Reason: required setting up and testing with database
 
 **Kennedy**
@@ -51,6 +53,7 @@ Finished last week:
 Not finished:
 - Add photo button #33
 - Image Storage database #67
+
 Reason: waiting on other member's work as a base 
 
 **Grace**
@@ -60,8 +63,10 @@ Finished last week:
 
 Not finished:
 - 02.04.01 drop-down list for social situation #11
+
 Reason: still working on changing the style of drop-down list
 - 01.04 - 01.06 (edit, view, remove mood event)
+
 Reason: waiting on the base of mood event to be created
 
 **Naved**
