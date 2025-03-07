@@ -12,7 +12,7 @@ Grace: 02.04.01 #11, 01.04-01.06
 
 Naved: 01.01.01, 01.02.01, 01.03.01
 
-Abdul: 
+Abdul: US 04.01.01, US 04.01.02, US 04.02.01, US 04.03.01
 
 
 ## ========Last week Report========
@@ -86,4 +86,22 @@ Not finished:
 Reason: midterm and religious obligations
 
 **Abdul**
+Near finished:
+* US US 04.01.01 
+ - view a list of the mood history which needs to be shown sorted by date and time by showing the most recent first 
+ - Needs to keep a list of past moods with date and time for each user, list of moods must have the list of moods from most recent to oldest or have a for loop go through the list in reverse order to display the moods. [unfinished]
+
+Unfinished:
+ * US US 04.01.02
+ - database of mood event list
+ * US 04.02.01
+ - filter the mood history list such that it only shows the mood events from the most recent week
+ - Access the posts and apply a filter to sort by time period
+ * US 04.03.01
+ - filter the mood history list to only show the mood events that have a particular emotional state
+ - A drop-down menu for the user to select an emotional state. Mood events will then be displayed in order of date, with most recent events appearing first
+Reason unfinsihed: Midterms, Religious obligation, Multiple assignments.
+
+
+
 
