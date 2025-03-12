@@ -1,4 +1,4 @@
-# ========================== SPRINT PLANNING MARCH 11 ==========================
+# == SPRINT PLANNING MARCH 11 ==
 Kennedy:
 - filter myposts for only followers (add follow variable)  
 - Profile sign-out button
@@ -28,7 +28,7 @@ Abdul
 Arshdeep
 - Location 060301
 
-## ========================== Meeting Notes ==========================
+## === Meeting Notes ===
 - EVENT is the OFFICIAL class for mood event 
 - Prioritize xml before the back end
 - MEETING **EVERY** FRIDAY AFTER CLASS
