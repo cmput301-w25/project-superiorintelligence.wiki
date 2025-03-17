@@ -27,8 +27,8 @@ Abdul
 - 040301 Drop-down menu to filter by emotional state for mood history 
 
 Arshdeep
-- Location 060301
-
+- US 06.02.01
+- #41, #42, #43, #44
 ## === Meeting Notes ===
 - EVENT is the OFFICIAL class for mood event 
 - Prioritize xml before the back end
