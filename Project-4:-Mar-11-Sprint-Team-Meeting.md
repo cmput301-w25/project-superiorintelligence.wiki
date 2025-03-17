@@ -11,8 +11,8 @@ Michael:
 - US 030201: search for username and profile pops up (optional maybe next week) 
 
 Grace:  
-- 010601 Remove mood event #88 , #89
-- 010101 Trigger word to reason #192
+- 010601 Remove mood event [#88]https://github.com/cmput301-w25/project-superiorintelligence/issues/88, [#89]https://github.com/cmput301-w25/project-superiorintelligence/issues/89
+- 010101 Trigger word to reason [#192](https://github.com/cmput301-w25/project-superiorintelligence/issues/192#issue-2924203022)
 
 Naved 
 - 010501 Edit mood event without creating a new one
