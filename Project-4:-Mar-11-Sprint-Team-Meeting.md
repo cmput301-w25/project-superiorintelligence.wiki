@@ -1,9 +1,10 @@
 # == SPRINT PLANNING MARCH 11 ==
 Kennedy:
-- filter myposts for only followers (add follow variable)  
-- Profile sign-out button
-- XML for other person
-- Notification 
+- 05.04.01 sub-issue #200 filter myposts for only followers (add follow variable)  
+- Profile sign-out button for Michael
+- 05.02.02 XML for other person's profile
+- US 05.01.01
+- US 05.02.01
 
 Michael: 
 - Profile sign-out implementation 
