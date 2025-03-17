@@ -14,6 +14,7 @@ Michael:
 Grace:  
 - 010601 Remove mood event [#88](https://github.com/cmput301-w25/project-superiorintelligence/issues/88), [#89](https://github.com/cmput301-w25/project-superiorintelligence/issues/89)
 - 010101 Trigger word to reason [#192](https://github.com/cmput301-w25/project-superiorintelligence/issues/192#issue-2924203022)
+- 020101 Change text limit from 20chars/3words to 200chars [#194](https://github.com/cmput301-w25/project-superiorintelligence/issues/194)
 
 Naved 
 - 010501 Edit mood event without creating a new one
@@ -22,7 +23,6 @@ Naved
 - US 05.05.01 (if time permits)
 
 Abdul
-- 020101 Change from 3 words to 200 character
 - 040201 Create filter to recent week
 - 040301 Drop-down menu to filter by emotional state for mood history 
 
