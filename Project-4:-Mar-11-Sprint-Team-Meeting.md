@@ -10,12 +10,12 @@ Michael:
 - 030101 Profile first and last name to update on the profile page  
 - US 030201: search for username and profile pops up (optional maybe next week) 
 
-Grace: 
-- 010501 Edit mood event without creating a new one 
-- 010601 Remove mood event 
-- 010101 Trigger word to reason  
+Grace:  
+- 010601 Remove mood event #88 , #89
+- 010101 Trigger word to reason #192
 
 Naved 
+- 010501 Edit mood event without creating a new one
 - US 05.03.01
 - US 05.04.01
 - US 05.05.01 (if time permits)
