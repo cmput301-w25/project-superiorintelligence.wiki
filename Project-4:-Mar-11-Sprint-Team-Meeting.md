@@ -27,6 +27,7 @@ Abdul
 - 040301 Drop-down menu to filter by emotional state for mood history 
 
 Arshdeep
+-https://github.com/orgs/cmput301-w25/projects/9?pane=issue&itemId=96029864&issue=cmput301-w25%7Cproject-superiorintelligence%7C16
 - US 06.02.01
 - #41, #42, #43, #44
 ## === Meeting Notes ===
