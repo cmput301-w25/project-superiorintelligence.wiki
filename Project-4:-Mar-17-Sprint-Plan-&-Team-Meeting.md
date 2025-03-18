@@ -41,7 +41,7 @@ Kennedy:
 - [x] [NEW] 05.02.02 view all users who have requested to follow me  [#201](https://github.com/cmput301-w25/project-superiorintelligence/issues/201)
 
 Michael:
-- [x] 03.02.01 search for other user [#197](https://github.com/cmput301-w25/project-superiorintelligence/issues/197)
+- [ ] 03.02.01 search for other user [#197](https://github.com/cmput301-w25/project-superiorintelligence/issues/197)
 - [x] Profile sign-out implementation 
 - [x] 03.01.01 Profile first and last name to update on the profile page [#18](https://github.com/cmput301-w25/project-superiorintelligence/issues/18) 
 
