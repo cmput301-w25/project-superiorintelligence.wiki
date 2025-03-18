@@ -47,3 +47,4 @@ Arshdeep:
 - Implementations and xml
 - Mar 25th: deadline for all user stories
 - Mar 26-28th: clean up codes, finish all test cases, wow factor (if time permits)
+- MoodCreateAndEditActivity is too clustered! Please modularize it
