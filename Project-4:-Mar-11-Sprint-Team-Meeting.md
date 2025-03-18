@@ -1,6 +1,6 @@
 # == SPRINT PLANNING MARCH 11 ==
 Kennedy:
-- 05.04.01 sub-issue #200 filter myposts for only followers (add follow variable)  
+- 05.04.01 sub-issue #200 filter myposts for only followers (add follow variable)  [#200](https://github.com/cmput301-w25/project-superiorintelligence/issues/200)
 - Profile sign-out button for Michael
 - 05.02.02 XML for other person's profile
 - US 05.01.01
