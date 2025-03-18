@@ -19,10 +19,10 @@ Arshdeep:
 - [ ] 06.04.01 [#22](https://github.com/cmput301-w25/project-superiorintelligence/issues/22)
 
 Abdul (mood history):
-- [ ] 04.01.01 [#15](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
-- [ ] 04.02.01 [#16](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
-- [ ] 04.03.01 [#21](https://github.com/cmput301-w25/project-superiorintelligence/issues/6)
-- [ ] 04.04.01 [#22](https://github.com/cmput301-w25/project-superiorintelligence/issues/7)
+- [ ] 04.01.01 [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
+- [ ] 04.02.01 [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
+- [ ] 04.03.01 [#6](https://github.com/cmput301-w25/project-superiorintelligence/issues/6)
+- [ ] 04.04.01 [#7](https://github.com/cmput301-w25/project-superiorintelligence/issues/7)
 
 
 ## ----------Mar 11 Report-------------
