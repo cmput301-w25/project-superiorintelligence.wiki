@@ -2,7 +2,7 @@
 Kennedy:
 - 05.04.01 sub-issue #200 filter myposts for only followers (add follow variable)  [#200](https://github.com/cmput301-w25/project-superiorintelligence/issues/200)
 - Profile sign-out button for Michael
-- 05.02.02 XML for other person's profile
+- 05.02.02 [#201](https://github.com/orgs/cmput301-w25/projects/9?pane=issue&itemId=102373749&issue=cmput301-w25%7Cproject-superiorintelligence%7C201)
 - US 05.01.01
 - US 05.02.01
 
