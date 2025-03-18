@@ -10,7 +10,7 @@ Left to do:
 - 4.1-4.4 
 - Offline
 
-PLEASE READ THIS AND COMMUNICATION WITH YOUR TEAM MEMBERS THAT ARE WORKING ON THE CORRELATED ISSUES 
+PLEASE READ THIS AND COMMUNICATE WITH YOUR TEAM MEMBERS THAT ARE WORKING ON THE CORRELATED ISSUES 
 - 4.4 and 5.6 should use the same function (filter reason)
 - 4.2, 5.3, 5.4 should use the same function (recent week) ==> maybe 4.1 sort by date
 - 4.3 and 5.5 should use the same function (filter emotional state) 
