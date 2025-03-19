@@ -1,7 +1,8 @@
+Meeting with Seth:
 - Event Class javadoc is a good example, fix the rest 
 - Do tests as you go 
 - If the issue is done but test is not, DON'T close it but put a label on it
-- Follow and filtering and Map can share 
+- Follow and filtering and Map can share functions
 
 
 Left to do:
