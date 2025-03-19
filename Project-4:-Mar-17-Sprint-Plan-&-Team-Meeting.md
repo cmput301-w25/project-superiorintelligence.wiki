@@ -25,7 +25,7 @@ Michael:
 - [ ] 05.03.01 (3 most recent) [#25](https://github.com/cmput301-w25/project-superiorintelligence/issues/25)
 - [ ] 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 
-**For reaching out and communicate: **
+**For reaching out and communication: **
 
 4.4 and 5.6 should use the same function (filter reason) [Naved]
 4.1, 4.2, 5.3, 5.4 should use the same function (recent week) ==> maybe 4.1 sort by date [Abdul, Grace, Michael]
