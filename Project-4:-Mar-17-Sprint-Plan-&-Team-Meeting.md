@@ -27,9 +27,9 @@ Michael:
 
 **For reaching out and communication: **
 
-4.4 and 5.6 should use the same function (filter reason) [Naved]
-4.1, 4.2, 5.3, 5.4 should use the same function (recent week) ==> maybe 4.1 sort by date [Abdul, Grace, Michael]
-4.3 and 5.5 should use the same function (filter emotional state) [Abdul, Grace]
+- 4.4 and 5.6 should use the same function (filter reason) [Naved]
+- 4.1, 4.2, 5.3, 5.4 should use the same function (recent week) ==> maybe 4.1 sort by date [Abdul, Grace, Michael]
+- 4.3 and 5.5 should use the same function (filter emotional state) [Abdul, Grace]
 
 ## ----------Mar 11 Report-------------
 Naved:
