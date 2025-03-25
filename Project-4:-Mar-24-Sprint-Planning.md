@@ -4,7 +4,10 @@ TO DO NOT ASSIGNED
 - [ ] 03.03.01
 
 Abdul:
-- [ ] 04.03.01 (filter emotional state my mood) [#6](https://github.com/cmput301-w25/project-superiorintelligence/issues/6)
+- [ ] Test cases for 04.01.01 and fix the pop-up of the emotions filters to match the general theme [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
+- [ ] Test cases for 04.03.01 [#6](https://github.com/cmput301-w25/project-superiorintelligence/issues/6)
+- [ ] the drop down menu from the spinner doesnt match the theme of the over chat, will change this
+- [ ] Bug searches and fixes
 
 Naved:
 - bugs 
@@ -25,6 +28,7 @@ Arsh:
 
 Abdul:
 - [x] 04.01.01 (sort mood history by recent date) [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
+- [x] 04.03.01 (filter emotional state my mood) [#6](https://github.com/cmput301-w25/project-superiorintelligence/issues/6)
 
 Michael:
 - [x] 03.02.01 (filter users) [#197](https://github.com/cmput301-w25/project-superiorintelligence/issues/197)
