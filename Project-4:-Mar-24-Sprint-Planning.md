@@ -18,7 +18,7 @@ Michael:
 - [ ] 05.03.01 (3 most recent) [#25](https://github.com/cmput301-w25/project-superiorintelligence/issues/25)
 - [ ] 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 
-##===========Last Week Report from Mar 17===========
+## ===========Last Week Report from Mar 17===========
 
 Abdul:
 - [x] 04.01.01 (sort mood history by recent date) [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
