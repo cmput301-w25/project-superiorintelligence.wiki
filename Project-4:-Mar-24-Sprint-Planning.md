@@ -18,6 +18,10 @@ Michael:
 - [ ] 05.03.01 (3 most recent) [#25](https://github.com/cmput301-w25/project-superiorintelligence/issues/25)
 - [ ] 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 
+Arsh:
+- [ ] 06.03.01 [#21](https://github.com/orgs/cmput301-w25/projects/9/views/1?pane=issue&itemId=96030541&issue=cmput301-w25%7Cproject-superiorintelligence%7C21)
+- [ ] 06.04.01 [#22](https://github.com/orgs/cmput301-w25/projects/9/views/1?pane=issue&itemId=96031229&issue=cmput301-w25%7Cproject-superiorintelligence%7C22)
+
 ## ===========Last Week Report from Mar 17===========
 
 Abdul:
