@@ -17,7 +17,6 @@ Naved:
 Grace: 
 - [ ] 07.01.01 (offline)[Kinda done but very slow] [#20](https://github.com/cmput301-w25/project-superiorintelligence/issues/20)
 
-- [ ] Test case 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
 - [ ] Test case 04.02.01 (filter my mood in recent week) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
 - [ ] Test case 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 - [ ] Test case 05.05.01 (filter emotional state for following) [#28](https://github.com/cmput301-w25/project-superiorintelligence/issues/28)
@@ -25,6 +24,7 @@ Grace:
 
 Michael:
 - [ ] 05.03.01 (3 most recent) [#25](https://github.com/cmput301-w25/project-superiorintelligence/issues/25)
+- [ ] Test case 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
 
 Arsh:
 - [ ] 06.03.01 [#21](https://github.com/orgs/cmput301-w25/projects/9/views/1?pane=issue&itemId=96030541&issue=cmput301-w25%7Cproject-superiorintelligence%7C21)
@@ -33,6 +33,7 @@ Arsh:
 Kennedy:
 - [ ] Going through test cases 
 - [ ] 05.02 & 03.03 (Viewing user profile from search and follow request) 
+- [ ] Test case 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
 - [ ] UI Mock
 
 ## ===========Last Week Report from Mar 17===========
