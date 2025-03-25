@@ -1,8 +1,8 @@
 ## ----------Sprint Plan Mar 17-------------
 
 Naved:
-- [ ] 04.04.01 (filter reason for my mood) [#7](https://github.com/cmput301-w25/project-superiorintelligence/issues/7)
-- [ ] 05.06.01 (filter reason for following) [#29](https://github.com/cmput301-w25/project-superiorintelligence/issues/29)
+- [x] 04.04.01 (filter reason for my mood) [#7](https://github.com/cmput301-w25/project-superiorintelligence/issues/7)
+- [x] 05.06.01 (filter reason for following) [#29](https://github.com/cmput301-w25/project-superiorintelligence/issues/29)
 
 Grace:
 - [x] 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
@@ -15,14 +15,14 @@ Kennedy:
 - [ ] 05.07.02 (viewing comments) 
 
 Abdul:
-- [ ] 04.01.01 (sort mood history by recent date) [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
+- [x] 04.01.01 (sort mood history by recent date) [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
 - [ ] 04.03.01 (filter emotional state my mood) [#6](https://github.com/cmput301-w25/project-superiorintelligence/issues/6)
 
 Arsh:
 - [] Location
 
 Michael:
-- [ ] 03.02.01 (filter users)[almost done] [#197](https://github.com/cmput301-w25/project-superiorintelligence/issues/197)
+- [x] 03.02.01 (filter users)[almost done] [#197](https://github.com/cmput301-w25/project-superiorintelligence/issues/197)
 - [ ] 05.03.01 (3 most recent) [#25](https://github.com/cmput301-w25/project-superiorintelligence/issues/25)
 - [ ] 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 
