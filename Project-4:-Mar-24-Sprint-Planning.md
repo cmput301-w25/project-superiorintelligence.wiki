@@ -10,7 +10,6 @@ Naved:
 - bugs 
 
 Grace: 
-- [ ] 04.02.01 (filter recent week my mood) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
 - [ ] 05.05.01 (filter emotional state for following) [#28](https://github.com/cmput301-w25/project-superiorintelligence/issues/28)
 - [ ] 07.01.01 (offline)[Kinda done but very slow] [#20](https://github.com/cmput301-w25/project-superiorintelligence/issues/20)
 
@@ -32,6 +31,7 @@ Michael:
 
 Grace:
 - [x] 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
+- [x] 04.02.01 (filter recent week my mood) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
 
 Naved:
 - [x] 04.04.01 (filter reason for my mood) [#7](https://github.com/cmput301-w25/project-superiorintelligence/issues/7)
