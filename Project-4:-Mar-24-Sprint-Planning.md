@@ -32,6 +32,7 @@ Michael:
 Grace:
 - [x] 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
 - [x] 04.02.01 (filter recent week my mood) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
+- [x] 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 
 Naved:
 - [x] 04.04.01 (filter reason for my mood) [#7](https://github.com/cmput301-w25/project-superiorintelligence/issues/7)
