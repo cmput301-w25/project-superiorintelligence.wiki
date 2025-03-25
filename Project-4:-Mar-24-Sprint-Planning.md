@@ -36,6 +36,7 @@ Naved:
 Kennedy:
 
 Arsh:
+- [x] 06.02.01 [#16] (https://github.com/orgs/cmput301-w25/projects/9/views/2?pane=issue&itemId=96029864&issue=cmput301-w25%7Cproject-superiorintelligence%7C16)
 
 
 Bug:
