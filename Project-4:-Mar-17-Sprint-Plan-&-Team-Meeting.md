@@ -7,12 +7,12 @@ Naved:
 Grace:
 - [x] 01.07.01 (post status public/private) [#227](https://github.com/cmput301-w25/project-superiorintelligence/issues/227)
 - [x] 04.02.01 (filter recent week my mood) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
-- [ ] 05.05.01 (filter emotional state for following) [#28](https://github.com/cmput301-w25/project-superiorintelligence/issues/28)
+- [x] 05.05.01 (filter emotional state for following) [#28](https://github.com/cmput301-w25/project-superiorintelligence/issues/28)
 - [ ] 07.01.01 (offline) [#20](https://github.com/cmput301-w25/project-superiorintelligence/issues/20)
 
 Kennedy: 
-- [ ] 05.07.01 (commenting database)
-- [ ] 05.07.02 (viewing comments) 
+- [x] 05.07.01 (commenting database)
+- [x] 05.07.02 (viewing comments) 
 
 Abdul:
 - [x] 04.01.01 (sort mood history by recent date) [#5](https://github.com/cmput301-w25/project-superiorintelligence/issues/5)
