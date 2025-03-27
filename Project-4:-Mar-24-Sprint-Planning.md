@@ -18,7 +18,7 @@ Grace:
 - [x] 07.01.01 (offline)[Kinda done but very slow] [#20](https://github.com/cmput301-w25/project-superiorintelligence/issues/20)
 - [x] 05.03.01 (3 most recent) [#25](https://github.com/cmput301-w25/project-superiorintelligence/issues/25)
 
-- [ ] Test case 04.02.01 (filter my mood in recent week) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
+- [x] Test case 04.02.01 (filter my mood in recent week) [#12](https://github.com/cmput301-w25/project-superiorintelligence/issues/12)
 - [ ] Test case 05.04.01 (filter mood occur in last week) [#26](https://github.com/cmput301-w25/project-superiorintelligence/issues/26)
 - [ ] Test case 05.05.01 (filter emotional state for following) [#28](https://github.com/cmput301-w25/project-superiorintelligence/issues/28)
 
