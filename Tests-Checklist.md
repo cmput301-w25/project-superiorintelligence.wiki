@@ -33,8 +33,8 @@
 - [ ] US 07.01.01
 
 ### UNIT TESTS FOR:
-- [ ] Comment Class
-- [ ] CommentsAdapter Class
+- [ ] Comment Class [Kennedy working on it]
+- [ ] CommentsAdapter Class [Kennedy working on it]
 - [ ] CreateAccountActivity Class
 - [ ] Database Class
 - [ ] DeleteMoodFragment Class
