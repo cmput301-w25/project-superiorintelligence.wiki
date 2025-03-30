@@ -50,7 +50,7 @@
 - [ ] MoodMap Class
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
-- [ ] OfflineActivity Class
+- [x] OfflineActivity Class
 - [ ] OtherUserProfileActivity Class
 - [x] PhotoActivity Class
 - [x] Photobase Class
