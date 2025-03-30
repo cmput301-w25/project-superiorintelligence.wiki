@@ -20,8 +20,8 @@
 - [x] US 05.01.01
 - [x] US 05.02.01
 - [ ] US 05.02.02
-- [ ] US 05.03.01
-- [ ] US 05.04.01 [Grace working on it]
+- [x] US 05.03.01
+- [x] US 05.04.01
 - [ ] US 05.05.01 
 - [ ] US 05.06.01 
 - [x] US 05.07.01 
@@ -30,7 +30,7 @@
 - [ ] US 06.02.01 
 - [ ] US 06.03.01 
 - [ ] US 06.04.01 
-- [ ] US 07.01.01
+- [x] US 07.01.01
 
 ### UNIT TESTS FOR:
 - [x] Comment Class
@@ -38,8 +38,8 @@
 - [ ] CreateAccountActivity Class
 - [ ] Database Class
 - [ ] DeleteMoodFragment Class
-- [ ] Event Class
-- [ ] EventAdapter Class
+- [ ] Event Class [Kennedy working on it]
+- [ ] EventAdapter Class [Kennedy working on it]
 - [ ] EventDetailsActivity Class
 - [ ] FirestoreIdlingResource Class
 - [ ] Helper Class
