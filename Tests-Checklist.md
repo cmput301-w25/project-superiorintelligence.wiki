@@ -10,7 +10,7 @@
 - [x] US 02.02.01 
 - [x] US 02.03.01
 - [x] US 02.04.01 
-- [ ] US 03.01.01 
+- [x] US 03.01.01 
 - [x] US 03.02.01 
 - [x] US 03.03.01 
 - [ ] US 04.01.01 [Abdul working on it]
@@ -52,8 +52,8 @@
 - [ ] NotificationAdapter Class  [Naved working on it]
 - [ ] OfflineActivity Class
 - [ ] OtherUserProfileActivity Class
-- [ ] PhotoActivity Class [Kennedy working on it]
-- [ ] Photobase Class [Kennedy working on it]
+- [x] PhotoActivity Class [Kennedy working on it]
+- [x] Photobase Class [Kennedy working on it]
 - [ ] PostStatusFragment Class
 - [ ] ProfileActivity Class
 - [ ] RecentMoodEventFragment Class
