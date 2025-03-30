@@ -38,8 +38,8 @@
 - [ ] CreateAccountActivity Class
 - [ ] Database Class
 - [ ] DeleteMoodFragment Class
-- [ ] Event Class [Kennedy working on it]
-- [ ] EventAdapter Class [Kennedy working on it]
+- [x] Event Class
+- [x] EventAdapter Class
 - [ ] EventDetailsActivity Class
 - [ ] FirestoreIdlingResource Class
 - [ ] Helper Class
