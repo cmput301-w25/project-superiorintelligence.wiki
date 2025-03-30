@@ -33,8 +33,8 @@
 - [ ] US 07.01.01
 
 ### UNIT TESTS FOR:
-- [ ] Comment Class [Kennedy working on it]
-- [ ] CommentsAdapter Class [Kennedy working on it]
+- [x] Comment Class
+- [x] CommentsAdapter Class
 - [ ] CreateAccountActivity Class
 - [ ] Database Class
 - [ ] DeleteMoodFragment Class
@@ -52,8 +52,8 @@
 - [ ] NotificationAdapter Class  [Naved working on it]
 - [ ] OfflineActivity Class
 - [ ] OtherUserProfileActivity Class
-- [ ] PhotoActivity Class
-- [ ] Photobase Class
+- [ ] PhotoActivity Class [Kennedy working on it]
+- [ ] Photobase Class [Kennedy working on it]
 - [ ] PostStatusFragment Class
 - [ ] ProfileActivity Class
 - [ ] RecentMoodEventFragment Class
