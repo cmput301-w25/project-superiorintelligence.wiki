@@ -40,10 +40,10 @@
 - [ ] DeleteMoodFragment Class
 - [x] Event Class
 - [x] EventAdapter Class
-- [ ] EventDetailsActivity Class
+- [ ] EventDetailsActivity Class [Kennedy working]
 - [ ] FirestoreIdlingResource Class
 - [ ] Helper Class
-- [ ] HomeActivity Class
+- [ ] HomeActivity Class [Kennedy working]
 - [ ] LoginPageActivity Class
 - [ ] Mapper Class
 - [ ] MoodCreateAndEditActivity Class
@@ -51,11 +51,11 @@
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
 - [x] OfflineActivity Class
-- [ ] OtherUserProfileActivity Class [Kennedy working]
+- [x] OtherUserProfileActivity Class 
 - [x] PhotoActivity Class
 - [x] Photobase Class
 - [ ] PostStatusFragment Class
-- [ ] ProfileActivity Class [Kennedy working]
+- [x] ProfileActivity Class
 - [ ] RecentMoodEventFragment Class
 - [ ] RecentMoodEventRepository Class
 - [ ] SearchUsersActivity Class
