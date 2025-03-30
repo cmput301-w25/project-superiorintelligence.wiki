@@ -54,10 +54,10 @@
 - [x] OtherUserProfileActivity Class 
 - [x] PhotoActivity Class
 - [x] Photobase Class
-- [ ] PostStatusFragment Class
+- [x] PostStatusFragment Class
 - [x] ProfileActivity Class
-- [ ] RecentMoodEventFragment Class
-- [ ] RecentMoodEventRepository Class
+- [ ] RecentMoodEventFragment Class [Kennedy Working]
+- [ ] RecentMoodEventRepository Class [Kennedy Working]
 - [ ] SearchUsersActivity Class
 - [x] User Class
 - [x] UserAdapter Class
