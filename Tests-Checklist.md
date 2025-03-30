@@ -52,8 +52,8 @@
 - [ ] NotificationAdapter Class  [Naved working on it]
 - [ ] OfflineActivity Class
 - [ ] OtherUserProfileActivity Class
-- [x] PhotoActivity Class [Kennedy working on it]
-- [x] Photobase Class [Kennedy working on it]
+- [x] PhotoActivity Class
+- [x] Photobase Class
 - [ ] PostStatusFragment Class
 - [ ] ProfileActivity Class
 - [ ] RecentMoodEventFragment Class
