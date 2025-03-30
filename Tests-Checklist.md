@@ -41,7 +41,6 @@
 - [x] Event Class
 - [x] EventAdapter Class
 - [x] EventDetailsActivity Class 
-- [ ] FirestoreIdlingResource Class
 - [ ] Helper Class
 - [x] HomeActivity Class
 - [ ] LoginPageActivity Class [Naved Working]
