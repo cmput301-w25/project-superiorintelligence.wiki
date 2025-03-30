@@ -46,7 +46,7 @@
 - [ ] HomeActivity Class [Kennedy working]
 - [ ] LoginPageActivity Class
 - [ ] Mapper Class
-- [ ] MoodCreateAndEditActivity Class
+- [ ] MoodCreateAndEditActivity Class [Kennedy working]
 - [ ] MoodMap Class
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
