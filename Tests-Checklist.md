@@ -43,7 +43,7 @@
 - [x] EventDetailsActivity Class 
 - [ ] Helper Class
 - [x] HomeActivity Class
-- [ ] LoginPageActivity Class [Naved Working]
+- [x] LoginPageActivity Class
 - [ ] Mapper Class
 - [x] MoodCreateAndEditActivity Class 
 - [ ] MoodMap Class
