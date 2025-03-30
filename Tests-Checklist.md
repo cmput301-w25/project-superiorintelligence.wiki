@@ -44,7 +44,7 @@
 - [ ] FirestoreIdlingResource Class
 - [ ] Helper Class
 - [ ] HomeActivity Class [Kennedy working]
-- [ ] LoginPageActivity Class
+- [ ] LoginPageActivity Class [Naved Working]
 - [ ] Mapper Class
 - [ ] MoodCreateAndEditActivity Class [Kennedy working]
 - [ ] MoodMap Class
@@ -60,4 +60,5 @@
 - [ ] RecentMoodEventRepository Class
 - [ ] SearchUsersActivity Class
 - [x] User Class
+- [x] UserAdapter Class
 - [ ] FollowCheckCallback Class
