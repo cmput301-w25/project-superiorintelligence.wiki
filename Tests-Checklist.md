@@ -37,7 +37,7 @@
 - [x] CommentsAdapter Class
 - [ ] CreateAccountActivity Class
 - [x] Database Class
-- [x] DeleteMoodFragment Class
+- [ ] DeleteMoodFragment Class
 - [x] Event Class
 - [x] EventAdapter Class
 - [ ] EventDetailsActivity Class
