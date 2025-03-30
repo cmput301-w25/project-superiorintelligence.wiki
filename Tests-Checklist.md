@@ -48,8 +48,8 @@
 - [ ] Mapper Class
 - [ ] MoodCreateAndEditActivity Class
 - [ ] MoodMap Class
-- [ ] NotificationActivity Class [Naved working on it]
-- [ ] NotificationAdapter Class  [Naved working on it]
+- [x] NotificationActivity Class 
+- [x] NotificationAdapter Class  
 - [ ] OfflineActivity Class
 - [ ] OtherUserProfileActivity Class
 - [x] PhotoActivity Class
