@@ -51,11 +51,11 @@
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
 - [x] OfflineActivity Class
-- [ ] OtherUserProfileActivity Class
+- [ ] OtherUserProfileActivity Class [Kennedy working]
 - [x] PhotoActivity Class
 - [x] Photobase Class
 - [ ] PostStatusFragment Class
-- [ ] ProfileActivity Class
+- [ ] ProfileActivity Class [Kennedy working]
 - [ ] RecentMoodEventFragment Class
 - [ ] RecentMoodEventRepository Class
 - [ ] SearchUsersActivity Class
