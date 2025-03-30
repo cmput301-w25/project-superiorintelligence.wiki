@@ -37,16 +37,16 @@
 - [x] CommentsAdapter Class
 - [ ] CreateAccountActivity Class
 - [x] Database Class
-- [ ] DeleteMoodFragment Class
+- [x] DeleteMoodFragment Class
 - [x] Event Class
 - [x] EventAdapter Class
-- [ ] EventDetailsActivity Class [Kennedy working]
+- [x] EventDetailsActivity Class 
 - [ ] FirestoreIdlingResource Class
 - [ ] Helper Class
-- [ ] HomeActivity Class [Kennedy working]
+- [x] HomeActivity Class
 - [ ] LoginPageActivity Class [Naved Working]
 - [ ] Mapper Class
-- [ ] MoodCreateAndEditActivity Class [Kennedy working]
+- [x] MoodCreateAndEditActivity Class 
 - [ ] MoodMap Class
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
