@@ -59,6 +59,5 @@
 - [ ] RecentMoodEventFragment Class
 - [ ] RecentMoodEventRepository Class
 - [ ] SearchUsersActivity Class
-- [ ] User Class [Naved working]
-- [ ] UserAdapter Class [Naved working]
+- [x] User Class
 - [ ] FollowCheckCallback Class
