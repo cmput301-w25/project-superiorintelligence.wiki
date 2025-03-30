@@ -56,9 +56,9 @@
 - [x] Photobase Class
 - [x] PostStatusFragment Class
 - [x] ProfileActivity Class
-- [ ] RecentMoodEventFragment Class [Kennedy Working]
-- [ ] RecentMoodEventRepository Class [Kennedy Working]
-- [ ] SearchUsersActivity Class
+- [x] RecentMoodEventFragment Class
+- [x] RecentMoodEventRepository Class 
+- [ ] SearchUsersActivity Class [Kennedy Working]
 - [x] User Class
 - [x] UserAdapter Class
 - [ ] FollowCheckCallback Class
