@@ -191,3 +191,30 @@ the mood event's public/private status|Photobase: Loads the image for a mood eve
 |uses an EventAdapter to match the data to the UI|Event class used as the data model for mood events|
 ||HomeManager used if the user uses the filtering/sorting|
 ||RecyclerView & Adapter were used to display the mood events|
+
+## SearchUserManager
+(same as SearchUsersActivity and UserAdapter)
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|provide the methods for searching users by username|UserHelper is used as the data model for users|
+|filters the list of the UserHelper objects using the user inputted string in the search|FirebaseFirestore used for getting the user's data|
+||Userbase for the additional user management|
+||OtherUserProfileActivity for navigating to the selected profiles|
+
+## SearchUsersActivity
+(same as SearchUserManager and UserAdapter)
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|allows the user to search for other users using the EditText and buttons|UserHelper is used as the data model for users|
+|searches the database for users matching the search criteria|FirebaseFirestore used for getting the user's data|
+|displays the search results in a RecyclerView|Userbase for the additional user management|
+||OtherUserProfileActivity for navigating to the selected profiles|
+
+## UserAdapter
+(same as SearchUserManager and SearchUsersActivity)
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|puts the UserHelper's objects to a RecyclerView for display|UserHelper is used as the data model for users|
+|handles the items clicks to navigate to the selected user’s profile|FirebaseFirestore used for getting the user's data|
+||Userbase for the additional user management|
+||OtherUserProfileActivity for navigating to the selected profiles|
