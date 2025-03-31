@@ -2,7 +2,7 @@
 
 ## Event
 | **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
+|------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
 |**Encapsulate all of the data for a single mood event:**| Comment: (Comments.java) keeps the events comments.|
 
 | - all of the info such as title, date (as a string and timestamp), the overlay color, the image URL (if it exists for said mood event), emoji.| Mapper (Mapper.java) on every interaction between the Event objects and the Firestore document maps. |
