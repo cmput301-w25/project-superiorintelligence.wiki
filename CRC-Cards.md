@@ -5,9 +5,9 @@
 |----------------------|------------------|
 |**Encapsulate all of the data for a single mood event:**| Comment: (Comments.java) keeps the events comments.|
 
-| - all of the info such as title, date (as a string and timestamp), the overlay color, the image URL (if it exists for said mood event), emoji.| Mapper (Mapper.java) on every interaction between the Event objects and the Firestore document maps.|
+| - all of the info such as title, date (as a string and timestamp), the overlay color, the image URL (if it exists for said mood event), emoji.| Mapper (Mapper.java) on every interaction between the Event objects and the Firestore document maps. |
 
-| - it has all of the mood details such as the mood, mood explanation/description and the social situation.| Database (Database.java) used for saving, updating, loading, and deleting events| EventManager (EventManager.java) used for determining the appropriate emoji and its overlay color based on the mood.|
+| - it has all of the mood details such as the mood, mood explanation/description and the social situation.| Database (Database.java) used for saving, updating, loading, and deleting events | EventManager (EventManager.java) used for determining the appropriate emoji and its overlay color based on the mood. |
 
 | - contains all of the user information for a mood post like the mood event's creator’s username.| HomeManager (HomeManager.java) used for filtering, sorting, upserting, and removing events in the UI |
 
