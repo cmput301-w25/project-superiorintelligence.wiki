@@ -9,65 +9,143 @@
 | - contains all of the user information for a mood post like the mood event's creator’s username. | HomeManager (HomeManager.java) used for filtering, sorting, upserting, and removing events in the UI |
 | - contains the info on the geolocation (latitude and longitude) (if specified by user when making the mood) and whether the post status is public/private status. | |
 | - 'Event' also keeps a list of the comments that were made under any single mood event. | |
-| - 'Event' also provides getters and setters needed to access and modify any of these properties. | |
+| - 'Event' also provides getters and setters needed to access and modify any of these properties. | | 
 
-## Profile
-| **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
-| Store unique username and user information | MoodEvent |
-| Manage user preferences | MoodHistory |
-| Maintain list of followed users | MoodFollowing |
-| Manage user's permission (location, device, etc) | StorageManager |
-
-
-## MoodHistory
-| **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
-| Maintain a list of past MoodEvents | MoodEvent |
-| Sort MoodEvents by date in reverse chronological order | Profile |
-| Provide filtering options based on date, emotional state, and keywords | StorageManager |
-
-## MoodFollowing
-| **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
-| Store a list of followed participants | Profile |
-| Maintain and display recent mood events of followed participants | MoodEvent |
-| Provide filtering options for followed mood events | StorageManager |
-
-## MoodMap
-| **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
-| Display a map of mood events with their locations | MoodEvent |
-| Filter displayed mood events based on history and following lists | Profile |
-| Show mood events within 5 km of the user | MoodFollowing |
-|  | LocationService |
-
-## StorageManager
-| **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
-| Store and retrieve MoodEvents, Profiles, and MoodHistory | MoodEvent |
-| Manage offline data synchronization | Profile |
-| Ensure image storage remains within limits | MoodHistory |
-|  | MoodFollowing |
-
-## LocationService
-| **Responsibilities** | **Collaborators** |
-|----------------------|------------------|
-| Retrieve the user’s current location | MoodEvent |
-| Attach location data to mood events (optional) | MoodMap |
-| Filter mood events based on proximity |  |
-
-## MoodPhoto
+## Comment
 | **Responsibilities** | **Collaborators** |
 |----------------------|-------------------|
-| Access user's device (gallery, camera) | Profile|
-| Store photo to database | StorageManager |
-| Show overview of the photo | MoodEvent |
+|**Encapsulate a single comment’s details: **| Event (Event.java) Comments are attached to events|
+| - Username of the commenter, comment text, and timestamp| |
+|Implement the Comparable interface to enable sorting (using the time string)| |
 
-## MoodReason
+## User 
 | **Responsibilities** | **Collaborators** |
 |----------------------|-------------------|
-| Retrieve/store text from textbox | StorageManager |
-| Validate text's size | MoodEvent |
+|stores and provides global access to the currently logged-in user’s data (name and username)|LoginPageActivity, uses the User class for current user information|
+|Basically a central user data holder across the app lifecycle|CreateAccountActivity, uses the User class for current user information|
+| |ProfileActivity, uses the User class for current user information|
+| |OtherUserProfileActivity, uses the User class for current user information|
+| |HomeActivity, uses the User class for current user information|
 
+## UserHelper
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|represents a user as stored in firestore|Userbase, uses UserHelper objects for firestore operations and following management|
+|maintains user attributes: full name, username, password (hashed), list of followers, and following|SearchUserManager:used for filtering and searching for other users|
+|serves as the data search for user-related operations (such as in searches and follow management)| |
 
+## Database
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|handles all of the firestore operations and data that relates to events:|Event: as the primary data model for mood events|
+| - save new events, updates existing ones, loads events (and split them into categories such as for "MYPOSTS", "FOLLOWED", and "EXPLORE"), and deleting events|Mapper: uses Database for mapping between event objects and their respective Firestore document maps|
+|save all the comments by updating their corresponding Firestore document|FirebaseFirestore: the backend data store|
+|provides callback interfaces for saving, updating, loading, and deleting|EventDetailsActivity: receives callbacks for event operations|
+
+## Mapper
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|converts Event objects into Map data for saving to Firestore.|Database, the Mapper class is used by Database when saving or loading events from firestore|
+|converts a Firestore DocumentSnapshot into an Event object|Event, when database is called events is needed as well as the primary data model for mood events|
+|Ensure the proper format for date, timestamp, and other fields||
+
+## Userbase
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|manages the user's account data which is stored in the firebase database|UserHelper uses Userbase as the firestore model for users|
+|checks to see if a user exists and the retrieve user details including the password hash if the user exists|FollowManager works with Userbase often when needing to update the UI based on follow status|
+|creates the new user accounts|FirebaseFirestore works with userbase for general data operations|
+|retrieves the detailed user information needed for profile display||
+|**handles follow and follow related operations such as:**||
+| - checking for the follow statuses between users||
+| - used to send, accept, and remove follow requests||
+| - retrieves the lists of incoming and pending follow requests for specific users||
+| - updates the users “following” and the users “followers” lists||
+
+## FollowManager
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|provides static use of the methods used for checking the following statuses between the current user and another user(s)|Userbase works with FollowingManager to get follow/follow request data|
+|updates the follow button UI based on the current state (follow, unfollow, pending request)|ProfileActivity works with FollowManager to help whereever following actions are initiated|
+|helps to determine whether or not a follow request has already been sent|SearchUsersActivity works with this class indirectly to be used to help with follow management when a user selects a profile|
+||OtherUserProfileActivity used for general follow actions|
+
+## HomeManager
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|**provides the logic needed for the home screen such as for:**|Event: Works with the list of Event objects|
+| - filtering through events by their text description (mood explanation), mood, and/or recent time (recent week or three most recent mood events)|HomeActivity works with homemanager to provide events and apply the filter(s)|
+| - sorts the events in reverse chronological order (making the most recent even appear at the top and the oldest event at the bottom)|Database works with this class as the the source of event data that this class manipulates|
+| - adds or updates events in the lists||
+| - removes events by their ID (e.g., after deletion)||
+
+## EventAdapter
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|binds a list of the Event class objects to a RecyclerView for displaying them  in the home screen|Event: provides data for each list item|
+|displays each of the event’s info such as the title, date, overlay color, mood (with emoji), image (loaded using the Photobase class), and 
+the mood event's public/private status|Photobase: Loads the image for a mood event from the firebase database|
+|handles each click events for launching the event details|HomeActivity: passes the event clicks events to the activity|
+|resets the view states to avoid problems with the recycling|PostStatusFragment: Invoked for status editing when needed|
+
+## CommentsAdapter
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|makes a list of the object of the Comment class to be used in the RecyclerView in the EventDetails screen|Comment: use to provides the comments data|
+|displays each of the comment’s username, date, and text|EventDetailsActivity: used for the RecyclerView to display the comments|
+|makes sure that the proper layout and styling for comment items is displayed||
+
+## PostStatusFragment
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|presents the dialog used for changing the status of a mood event being public/private|Event collaborates with the event that status is being changed|
+|allows for the user to confirm a status change by asking either “POST” or “CONFIRM” depending on context|Database, used for updating the event’s status being public or private|
+|provides the user’s choice back to the activity by calling back the interface|HostActivities: (EventDetailsActivity, MoodCreateAndEditActivity) both used for the implementation of the PostStatusDialogListener interface|
+
+## CreateAccountActivity
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|provides the UI for creating the new user sign-up|Userbase, used to check for existing users and to create a new account|
+|check to see if the input fields of the name, username, and password to ensure that none of them are empty|PasswordHasher hashes the password which it gets from CreateAccountActivity|
+|checks for if the username is unique by using the Userbase class|User is used to store the current user details|
+|hashes the password entered by using the PasswordHasher class before the account creation||
+|creates the new user in Firestore||
+|populates the User class and navigates to the LoginPageActivity||
+|handles the back navigation||
+
+## LoginPageActivity
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|provides the UI for the user login|PasswordHasher is used for password hashing|
+|check to see that the user input is valid and ensures the username and password are not empty|Userbase checks the user credentials|
+|uses the Userbase class to check to see if the user exists and to compare the hashed password|FirebaseAuth handles authentification|
+|handles the firebase authentification |SharedPreferences stores and accesses the user's details|
+|saves the user's details in the SharedPreferences class|User stores and accesses user's details|
+|populates the required User class data's and navigates to the HomeActivity after login is successful||
+|manages the loading indicators and disable buttons during processing||
+
+## ProfileActivity
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|displays the current user’s profile and its respective information including the full name, username, and the profile photo|Userbase used in updating and retrieving the user details|
+|**allow editing of the profile:**|FirebaseFirestore used for profile photo storage|
+| - changing the name (updating to Firebase using the Userbase class)|SharedPreferences used to cache the user's profile data|
+| - changing the profile photo|OtherUserProfileActivity is used to navigate to other users profiles or search|
+|loads the user's profile photo either from SharedPreferences or from Firestore if not already cached|SearchUsersActivity is used to navigate to other users profiles or search|
+|provides navigation to search for other users and sign out||
+
+## NotificationActivity
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|displays the notifications (especially for the follow requests) in a RecyclerView|Userbase used for follow request management (accepting or rejecting/removing)|
+|separating the incoming follow requests from pending ones into seperate tabs|FollowManager used indirectly through following|
+|allows the user to accept or to reject any incoming follow requests|RecyclerView used to display notifications|
+|navigates back to the HomeActivity, preserving selected tab and filter state||
+
+## NotificationAdapter 
+(similar to the NotificationActivity)
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|binds the notification data of the usernames and the request messages to a list of items|Userbase used for follow request management (accepting or rejecting/removing)|
+|displays the appropriate action buttons of accepting and denying incoming follow requests|FollowManager used indirectly through following|
+|updates the UI and the data when actions are taken|RecyclerView used to display notifications|
