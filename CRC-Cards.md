@@ -1,12 +1,15 @@
 # Object-Oriented Analysis (CRC Cards)
 
-## MoodEvent
+## Event
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
-| Store mood event details (date, time, emotional state, optional trigger, optional social situation) | Profile |
-| Provide methods to edit or delete a mood event | MoodHistory |
-| Attach optional location data | MoodMap |
-|  | StorageManager |
+|**Encapsulate all of the data for a single mood event:**| - Comment: (Comments.java) keeps the events comments.
+| - all of the info such as title, date (as a string and timestamp), the overlay color, the image URL (if it exists for said mood event), emoji.| Mapper (Mapper.java) on every interaction between the Event objects and the Firestore document maps.|
+| - it has all of the mood details such as the mood, mood explanation/description and the social situation.| Database (Database.java) used for saving, updating, loading, and deleting events|
+| - contains all of the user information for a mood post like the mood event's creator’s username.|
+| - contains the info on the geolocation (latitude and longitude) (if specified by user when making the mood) and whether the post status is public/private status.|
+| - 'Event' also keeps a list of the comments that were made under any single mood event.|
+| - 'Event' also provides getters and setters needed to access and modify any of these properties.|
 
 ## Profile
 | **Responsibilities** | **Collaborators** |
