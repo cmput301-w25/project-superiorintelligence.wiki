@@ -149,3 +149,45 @@ the mood event's public/private status|Photobase: Loads the image for a mood eve
 |binds the notification data of the usernames and the request messages to a list of items|Userbase used for follow request management (accepting or rejecting/removing)|
 |displays the appropriate action buttons of accepting and denying incoming follow requests|FollowManager used indirectly through following|
 |updates the UI and the data when actions are taken|RecyclerView used to display notifications|
+
+## PhotoActivity
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|provides options to take a photo with the camera or select an image from the photo gallery of the phone emulator|Photobase stores the image and uploads and retrieves the image when needed|
+|handles the permissions for camera and gallery access|AndriodEmulator camera (if used)|
+|**Process the selected image:**|AndriodEmulator photos (if used)|
+| - converts the image into a bitmap||
+| - validates the image size making sure that it is below 64kb||
+| - displays the image in the UI||
+|uploads the processed image to the firebase database using the Photobase class and returns the document ID||
+
+## Photobase
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|manages the image storage and retrieval using Firestore|PhotoActivity used to handle the image upload and load requests|
+|converts the image into Bitmap string|FirebaseFirestore to store the photo|
+|uploads the image to Firestore after checking the size||
+|retrieves the image from Firestore and convert them for display||
+
+## OfflineActivity
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|enables the Firestore’s offline data persistence|FirebaseFirestore is used for setting offline persistence options|
+|configures the firestore settings to allow proper work without wifi||
+
+## RecentMoodEventRepository
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|check the Firebase database for recent mood events for the “MyPosts” tab and orders them by their timestamps in descending order (making the most recent appear at the top and the least recent appear at the bottom of the list)|FirebaseFirestore used to check event data|
+|maps the database documents to Event objects|Event class used as the data model for mood events|
+||HomeManager used if the user uses the filtering/sorting|
+||RecyclerView & Adapter were used to display the mood events|
+
+## RecentMoodEventFragment
+(similar to RecentMoodEventRepository)
+| **Responsibilities** | **Collaborators** |
+|----------------------|-------------------|
+|displays a list of recent mood events in a RecyclerView|FirebaseFirestore used to check event data|
+|uses an EventAdapter to match the data to the UI|Event class used as the data model for mood events|
+||HomeManager used if the user uses the filtering/sorting|
+||RecyclerView & Adapter were used to display the mood events|
