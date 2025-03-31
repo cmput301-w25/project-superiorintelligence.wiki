@@ -35,16 +35,16 @@
 ### UNIT TESTS FOR:
 - [x] Comment Class
 - [x] CommentsAdapter Class
-- [ ] CreateAccountActivity Class
+- [ ] CreateAccountActivity Class [Kennedy Working]
 - [x] Database Class
 - [x] DeleteMoodFragment Class
 - [x] Event Class
 - [x] EventAdapter Class
 - [x] EventDetailsActivity Class 
-- [ ] Helper Class
+- [x] Helper Class
 - [x] HomeActivity Class
 - [x] LoginPageActivity Class
-- [ ] Mapper Class [Kennedy Working]
+- [x] Mapper Class
 - [x] MoodCreateAndEditActivity Class
 - [ ] MoodMap Class [Naved working]
 - [x] NotificationActivity Class 
