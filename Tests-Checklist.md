@@ -45,7 +45,7 @@
 - [x] HomeActivity Class
 - [x] LoginPageActivity Class
 - [ ] Mapper Class [Kennedy Working]
-- [x] MoodCreateAndEditActivity Class [Test case fails. Naved working]
+- [x] MoodCreateAndEditActivity Class
 - [ ] MoodMap Class
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
