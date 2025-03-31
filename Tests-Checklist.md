@@ -44,7 +44,7 @@
 - [ ] Helper Class
 - [x] HomeActivity Class
 - [x] LoginPageActivity Class
-- [ ] Mapper Class
+- [ ] Mapper Class [Kennedy Working]
 - [x] MoodCreateAndEditActivity Class [Test case fails. Naved working]
 - [ ] MoodMap Class
 - [x] NotificationActivity Class 
@@ -57,7 +57,7 @@
 - [x] ProfileActivity Class
 - [x] RecentMoodEventFragment Class
 - [x] RecentMoodEventRepository Class 
-- [ ] SearchUsersActivity Class [Kennedy Working]
+- [x] SearchUsersActivity Class 
 - [x] User Class
 - [x] UserAdapter Class
-- [ ] FollowCheckCallback Class
+- [x] FollowCheckCallback Class
