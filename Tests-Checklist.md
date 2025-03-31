@@ -35,7 +35,7 @@
 ### UNIT TESTS FOR:
 - [x] Comment Class
 - [x] CommentsAdapter Class
-- [ ] CreateAccountActivity Class [Kennedy Working]
+- [x] CreateAccountActivity Class
 - [x] Database Class
 - [x] DeleteMoodFragment Class
 - [x] Event Class
