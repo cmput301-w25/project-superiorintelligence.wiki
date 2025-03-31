@@ -46,7 +46,7 @@
 - [x] LoginPageActivity Class
 - [x] Mapper Class
 - [x] MoodCreateAndEditActivity Class
-- [ ] MoodMap Class [Naved working]
+- [x] MoodMap Class 
 - [x] NotificationActivity Class 
 - [x] NotificationAdapter Class  
 - [x] OfflineActivity Class
